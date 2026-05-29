@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "postscript": {
+      "command": "postscript-mcp",
+      "env": {
+        "POSTSCRIPT_API_KEY": "your-postscript-private-api-key"
+      }
+    }
+  }
+}
